@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls -la ~/.nvm 2>&1 | head -5; echo \"---\"; ls /usr/local/bin | grep -i node 2>&1; echo \"---\"; ls /opt/homebrew/bin 2>&1 | grep -i node; echo \"---brew---\"; which brew)",
+      "Bash(npm run *)",
+      "WebSearch",
+      "Bash(python3 -c \"import markitdown\")",
+      "Bash(npm install *)",
+      "Bash(npx tsc *)",
+      "Bash(npx eslint *)"
+    ]
+  }
+}
